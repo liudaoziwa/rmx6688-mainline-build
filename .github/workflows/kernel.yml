@@ -30,7 +30,7 @@ jobs:
         llvm-strip --version
         make --version | head -1
     - name: Clone kernel source
-      run: git clone --depth 1 --branch "$GITHUB_REF_NAME" "$KERNEL_REPO" kernel
+      run: git clone --depth 1 "$KERNEL_REPO" kernel
     - name: Clone nested initramfs repository
       run: git clone --depth 1 "$INITRAMFS_REPO" kernel/initramfs
     - name: Fix executable permissions for kernel and initramfs
